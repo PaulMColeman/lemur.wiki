@@ -4,9 +4,9 @@ LLM Meeting recorder notes from your own servers
 
 Lemur sits in the Windows system tray and records your calls by itself. When a call ends it turns the recording into a note: a transcript with everyone labelled, and a summary of the action items, decisions and open questions. The speech recognition and the AI that writes the summary run on servers you control, so your meetings never go to a cloud service.
 
-[Read the manual](Manual) [Run the servers](Self-hosting) ![](img/lemur-logo.svg)
+[Read the manual](Manual) [Run the servers](Self-hosting) ![](/PaulMColeman/lemur/wiki/img/lemur-logo.svg)
 
-![The Recordings window: a search box and date filter over a list of meetings under headings (Today, Yesterday, Earlier this week, Last week), each meeting with its title and a line on what it was about. The selected one is being summarized, and its timeline shows mixing, transcribing and naming speakers done, summarizing in progress, and writing the note still to come.](img/recordings.png)
+![The Recordings window: a search box and date filter over a list of meetings under headings (Today, Yesterday, Earlier this week, Last week), each meeting with its title and a line on what it was about. The selected one is being summarized, and its timeline shows mixing, transcribing and naming speakers done, summarizing in progress, and writing the note still to come.](/PaulMColeman/lemur/wiki/img/recordings.png)
 
 *The Recordings window. Search every meeting, see what each was about, and follow the ones being turned into notes.*
 

@@ -8,7 +8,7 @@ Lemur records on the PC, but the heavy lifting (speech to text, telling voices a
 
 ## The pieces
 
-![Diagram: the Windows PC running Lemur talks to Scriberr for transcription, and through LiteLLM to the voiceprint service and the summary model, all inside your own network.](img/self-hosting-diagram.svg)
+![Diagram: the Windows PC running Lemur talks to Scriberr for transcription, and through LiteLLM to the voiceprint service and the summary model, all inside your own network.](/PaulMColeman/lemur/wiki/img/self-hosting-diagram.svg)
 
 <table>
 <colgroup>

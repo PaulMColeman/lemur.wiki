@@ -37,7 +37,7 @@ Lemur used to be called Teams Recorder. The first time Lemur starts, it brings e
 
 The setup window walks through six steps: **Welcome to Lemur**, **Account**, **Recording**, **Notes**, **People** and **Ready**. Most steps are the same pages as in [Settings](Manual#settings), so you can change anything later.
 
-![The setup window's first step, Welcome to Lemur, explaining what Lemur does and reminding you to tell people you're recording.](img/setup-welcome.png)
+![The setup window's first step, Welcome to Lemur, explaining what Lemur does and reminding you to tell people you're recording.](/PaulMColeman/lemur/wiki/img/setup-welcome.png)
 
 *Step 1: what Lemur does, and a reminder to tell people you're recording.*
 
@@ -48,11 +48,11 @@ The setup window walks through six steps: **Welcome to Lemur**, **Account**, **R
 5.  **People.** Optional: recognising people by their voice, and where the people you name are kept. You can pick **This PC**, **OneDrive**, or **A folder I already use on another PC**.
 6.  **Ready.** Lemur tests each server. Tick **Start Lemur when I sign in to Windows** so it's always there for your calls, then click **Finish**.
 
-![The setup window's Account step: an Import setup file button, your name, the transcription server, the summary model and the key fields.](img/setup-account.png)
+![The setup window's Account step: an Import setup file button, your name, the transcription server, the summary model and the key fields.](/PaulMColeman/lemur/wiki/img/setup-account.png)
 
 *Step 2: import a setup file if you have one, then save your key.*
 
-![The setup window's last step, Ready: the connection test results and the Start Lemur when I sign in to Windows option.](img/setup-ready.png)
+![The setup window's last step, Ready: the connection test results and the Start Lemur when I sign in to Windows option.](/PaulMColeman/lemur/wiki/img/setup-ready.png)
 
 *Step 6: the connection test, and starting Lemur when you sign in.*
 
@@ -119,7 +119,7 @@ A meeting you recorded somewhere else, on your phone, a dictaphone or as a video
 
 For one file, Lemur shows what it worked out before importing, so you can change it:
 
-![The Import a recording window: the file's name and length, a Title box (blank, to let the notes suggest one), the start date and time, and a line saying the file didn't say when it was recorded, so the time is when it was last saved.](img/import.png)
+![The Import a recording window: the file's name and length, a Title box (blank, to let the notes suggest one), the start date and time, and a line saying the file didn't say when it was recorded, so the time is when it was last saved.](/PaulMColeman/lemur/wiki/img/import.png)
 
 *The title and start time Lemur worked out. Here the file didn't carry its recording time, so check it.*
 
@@ -194,7 +194,7 @@ Lemur tells you what it's doing with Windows notifications. Clicking one takes y
 
 Every meeting, newest first, under headings for when it was: what each one was about, and what is happening to the ones being recorded or turned into notes. Open it by double-clicking the tray icon, choosing **Recordings…** from the tray menu, starting Lemur again from the Start menu, or clicking one of its notifications.
 
-![The Recordings window: a search box and date filter over a list of meetings under headings (Today, Yesterday, Earlier this week, Last week), each heading with its count and total time, each meeting with its title and a line on what it was about. The selected meeting is being summarized: its timeline shows the recording, then mixing, transcribing and naming speakers done with their times, summarizing in progress, and writing the note still to come.](img/recordings.png)
+![The Recordings window: a search box and date filter over a list of meetings under headings (Today, Yesterday, Earlier this week, Last week), each heading with its count and total time, each meeting with its title and a line on what it was about. The selected meeting is being summarized: its timeline shows the recording, then mixing, transcribing and naming speakers done with their times, summarizing in progress, and writing the note still to come.](/PaulMColeman/lemur/wiki/img/recordings.png)
 
 *A meeting being summarized. Each row has the meeting's title and, under it, what it was about. The timeline shows how long each step took, the one running now, and roughly how long the rest will take.*
 
@@ -224,7 +224,7 @@ Type in the search box at the top, or press `Ctrl`+`F`. It finds meetings by any
 
 The box beside it limits the list to **Today**, **Yesterday**, the last 7 or 30 days, this month or last month, this year, or **Between dates…** that you choose. The count on the right says how many meetings are showing.
 
-![The Recordings window searching for "calendar": one meeting of nine matches. The panel beside its steps lists what it was about, who was there, and the lines where the word comes up, with the time and speaker for lines of the transcript.](img/recordings-search.png)
+![The Recordings window searching for "calendar": one meeting of nine matches. The panel beside its steps lists what it was about, who was there, and the lines where the word comes up, with the time and speaker for lines of the transcript.](/PaulMColeman/lemur/wiki/img/recordings-search.png)
 
 *A search: one meeting of nine matches, and the panel on the right shows where the word comes up.*
 
@@ -234,7 +234,7 @@ Select a meeting and the panel beside its steps shows what it was about and who 
 
 Select a meeting and click **Rename…**, or press `F2`.
 
-![The Rename meeting window: the meeting's date and app, a box with its title, a link to use the title the notes suggested, a Suggest a title button, and the name the note's files will get.](img/rename.png)
+![The Rename meeting window: the meeting's date and app, a box with its title, a link to use the title the notes suggested, a Suggest a title button, and the name the note's files will get.](/PaulMColeman/lemur/wiki/img/rename.png)
 
 *The title the notes suggested is one click away. The note's files are renamed to match.*
 
@@ -252,7 +252,7 @@ Transcription doesn't know the names of your company's products, customers or pe
 3.  Type how it should be written. Lemur counts the meetings that have the wrong word.
 4.  Click **Fix**.
 
-![The Fix a word window: it wrote Cooper Netties, it should say Kubernetes, fix it in the 5 meetings already made that have it (four of them listed), and fix it in every new meeting too.](img/fix-word.png)
+![The Fix a word window: it wrote Cooper Netties, it should say Kubernetes, fix it in the 5 meetings already made that have it (four of them listed), and fix it in every new meeting too.](/PaulMColeman/lemur/wiki/img/fix-word.png)
 
 *One word fixed in five meetings, and in every meeting from now on.*
 
@@ -273,7 +273,7 @@ The line under the steps says when the notes should be ready (**Notes expected a
 
 The times to come are rough guesses. They start from measurements of the author's servers and adjust to yours as your meetings finish (only steps that worked first time count).
 
-![The Recordings window with a finished meeting selected: every step has a green check and its time, a line says how long after the call the notes were ready, and the panel beside it says what the meeting was about, who was there and where its note is. Under it, Keep recording is ticked, and its status says Done · recording kept.](img/recordings-done.png)
+![The Recordings window with a finished meeting selected: every step has a green check and its time, a line says how long after the call the notes were ready, and the panel beside it says what the meeting was about, who was there and where its note is. Under it, Keep recording is ticked, and its status says Done · recording kept.](/PaulMColeman/lemur/wiki/img/recordings-done.png)
 
 *A finished meeting: what it was about, who was there, every step's time, and how long after the call the notes were ready. It's marked Keep recording, so its audio stays.*
 
@@ -333,7 +333,7 @@ You can use your own summary instructions instead: see the [Notes tab](Manual#no
 
 ### The note page
 
-![A meeting note open in the browser: the title, date and length, the attendees as coloured chips with how long each talked, an audio player, the summary and action items, and the transcript with each speaker in their own colour.](img/note-page.png)
+![A meeting note open in the browser: the title, date and length, the attendees as coloured chips with how long each talked, an audio player, the summary and action items, and the transcript with each speaker in their own colour.](/PaulMColeman/lemur/wiki/img/note-page.png)
 
 *A note in the browser. Click any line of the transcript to hear it; the line being said is highlighted.*
 
@@ -382,7 +382,7 @@ In the transcript, your lines carry your name and everyone else starts as Speake
 
 Open it from the **Meeting notes ready** notification when voices weren't recognised, from **Name speakers…** in the Recordings window, from **Name voices in last meeting…** in the tray menu, or from the **Name speakers** link on a note page. It never pops up by itself.
 
-![The Who's speaking? window: one row per voice, each with its colour, a play button, a few lines that person said, a name box and a Remember box.](img/naming.png)
+![The Who's speaking? window: one row per voice, each with its colour, a play button, a few lines that person said, a name box and a Remember box.](/PaulMColeman/lemur/wiki/img/naming.png)
 
 *One row per voice: listen, read what they said, then type or pick a name.*
 
@@ -417,7 +417,7 @@ Open Settings from the tray menu (**Settings…**) or the Recordings window. It 
 
 Where your recordings are turned into text and notes.
 
-![The Account tab: your name, the transcription server type and address, the summary model, the keys, Test connection, and the setup file buttons.](img/settings-account.png)
+![The Account tab: your name, the transcription server type and address, the summary model, the keys, Test connection, and the setup file buttons.](/PaulMColeman/lemur/wiki/img/settings-account.png)
 
 *The Account tab.*
 
@@ -436,7 +436,7 @@ Where your recordings are turned into text and notes.
 
 When to record, and from which microphone and speakers.
 
-![The Recording tab: the option to record calls automatically, the list of call apps to watch, the start and stop timings, and the device choices.](img/settings-recording.png)
+![The Recording tab: the option to record calls automatically, the list of call apps to watch, the start and stop timings, and the device choices.](/PaulMColeman/lemur/wiki/img/settings-recording.png)
 
 *The Recording tab.*
 
@@ -454,7 +454,7 @@ When to record, and from which microphone and speakers.
 
 Where your meeting notes go, and how long audio is kept.
 
-![The Notes tab: the notes folder, whether the meeting file includes the transcript, the summary prompt choice, how many days to keep audio, whether each note's MP3 is deleted too, and the recordings folder.](img/settings-notes.png)
+![The Notes tab: the notes folder, whether the meeting file includes the transcript, the summary prompt choice, how many days to keep audio, whether each note's MP3 is deleted too, and the recordings folder.](/PaulMColeman/lemur/wiki/img/settings-notes.png)
 
 *The Notes tab.*
 
@@ -469,7 +469,7 @@ Where your meeting notes go, and how long audio is kept.
 
 Words and names your transcription gets wrong, and how to write them.
 
-![The Vocabulary tab: a table of correct spellings and what each is misheard as, such as Northwind Traders misheard as North Wind Traders and Northwind Traitors, and a Remove button.](img/settings-vocabulary.png)
+![The Vocabulary tab: a table of correct spellings and what each is misheard as, such as Northwind Traders misheard as North Wind Traders and Northwind Traitors, and a Remove button.](/PaulMColeman/lemur/wiki/img/settings-vocabulary.png)
 
 *The Vocabulary tab.*
 
@@ -485,7 +485,7 @@ Your transcription server may also be told to listen for these words: a Whisper 
 
 Real names in your notes instead of "Speaker B". See [Naming speakers](Manual#naming-speakers) for how it works.
 
-![The People tab: the option to recognise people by their voice, the naming level from Careful to Eager, introductions, the people folder, and the list of people you've named.](img/settings-people.png)
+![The People tab: the option to recognise people by their voice, the naming level from Careful to Eager, introductions, the people folder, and the list of people you've named.](/PaulMColeman/lemur/wiki/img/settings-people.png)
 
 *The People tab.*
 
@@ -500,7 +500,7 @@ Real names in your notes instead of "Speaker B". See [Naming speakers](Manual#na
 
 ### About
 
-![The About tab: the version, links to the settings file, logs, people, notes and recordings folders, links to the help pages, and the Copy diagnostics button.](img/settings-about.png)
+![The About tab: the version, links to the settings file, logs, people, notes and recordings folders, links to the help pages, and the Copy diagnostics button.](/PaulMColeman/lemur/wiki/img/settings-about.png)
 
 *The About tab.*
 
