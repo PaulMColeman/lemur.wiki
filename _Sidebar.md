@@ -1,0 +1,15 @@
+**Lemur**
+
+- [Overview](Home)
+- [User manual](Manual)
+  - [Getting started](Manual#getting-started)
+  - [Recording](Manual#recording)
+  - [The Recordings window](Manual#the-recordings-window)
+  - [Meeting notes](Manual#meeting-notes)
+  - [Naming speakers](Manual#naming-speakers)
+  - [Settings](Manual#settings)
+  - [Your data and privacy](Manual#your-data-and-privacy)
+  - [Troubleshooting](Manual#troubleshooting)
+  - [Command line: llmmr](Manual#command-line-llmmr)
+  - [Uninstalling](Manual#uninstalling)
+- [Self-hosting the servers](Self-hosting)

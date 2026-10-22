@@ -1,0 +1,46 @@
+<svg height="330" viewBox="0 0 900 330" width="900" xmlns="http://www.w3.org/2000/svg"><style>
+.box { fill: #f0f2f5; stroke: #dde2e8; } .box.pc { fill: #e3f3f0; stroke: #0f766e; } .box.svc { fill: #ffffff; stroke: #dde2e8; }
+.net { fill: none; stroke: #1f9d55; stroke-dasharray: 6 5; }
+text { fill: #1b2129; font: 13px "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; }
+text.h { font-weight: 700; font-size: 14px; } text.m { fill: #5a6472; font-size: 12px; }
+text.net-label { fill: #1f9d55; font-weight: 700; font-size: 12px; }
+.arrow { stroke: #5a6472; stroke-width: 1.6; fill: none; } .head { fill: #5a6472; }
+</style><rect fill="#ffffff" height="100%" width="100%"></rect>
+<defs>
+<marker id="ah" markerHeight="7" markerWidth="7" orient="auto-start-reverse" refX="9" refY="5" viewBox="0 0 10 10">
+<path class="head" d="M0 0 L10 5 L0 10 z"></path>
+</marker>
+</defs>
+<rect class="box pc" height="250" rx="12" width="234" x="16" y="40"></rect>
+<text class="h" x="32" y="70">Your Windows PC</text>
+<text class="m" x="32" y="90">Lemur, in the system tray</text>
+<text x="32" y="126">• records your mic and the call</text>
+<text x="32" y="152">• knows your voice from the</text>
+<text x="44" y="170">two tracks</text>
+<text x="32" y="196">• cuts short clips of each voice</text>
+<text x="32" y="222">• compares them with the</text>
+<text x="44" y="240">people you've named</text>
+<text x="32" y="266">• writes .md, .html and .mp3</text>
+<rect class="net" height="306" rx="16" width="594" x="290" y="12"></rect>
+<text class="net-label" x="306" y="32">YOUR NETWORK ONLY</text>
+<rect class="box svc" height="78" rx="10" width="548" x="320" y="46"></rect>
+<text class="h" x="336" y="72">1 · Scriberr</text>
+<text class="m" x="336" y="92">NVIDIA GPU · Parakeet TDT 0.6B v3 writes the words,</text>
+<text class="m" x="336" y="110">pyannote community-1 works out who spoke when</text>
+<rect class="box svc" height="140" rx="10" width="166" x="320" y="150"></rect>
+<text class="h" x="336" y="176">3 · LiteLLM</text>
+<text class="m" x="336" y="198">one address,</text>
+<text class="m" x="336" y="216">a key per person</text>
+<text class="m" x="336" y="240">+ Postgres</text>
+<rect class="box svc" height="58" rx="10" width="338" x="530" y="150"></rect>
+<text class="h" x="546" y="174">2 · Voiceprint service</text>
+<text class="m" x="546" y="195">CPU · TitaNet-L turns voice clips into voiceprints</text>
+<rect class="box svc" height="64" rx="10" width="338" x="530" y="226"></rect>
+<text class="h" x="546" y="250">4 · Summary model</text>
+<text class="m" x="546" y="272">GPU or unified memory · 64k+ tokens of context</text>
+<path class="arrow" d="M252 85 H316" marker-end="url(#ah)" marker-start="url(#ah)"></path>
+<path class="arrow" d="M252 220 H316" marker-end="url(#ah)" marker-start="url(#ah)"></path>
+<path class="arrow" d="M488 179 H526" marker-end="url(#ah)" marker-start="url(#ah)"></path>
+<path class="arrow" d="M488 258 H526" marker-end="url(#ah)" marker-start="url(#ah)"></path>
+<path class="arrow" d="M403 126 V146" marker-end="url(#ah)" stroke-dasharray="4 3"></path>
+</svg>
