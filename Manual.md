@@ -8,7 +8,7 @@ Lemur has two halves. The app on your PC records. Servers on your network turn t
 
 ### Install
 
-1.  Double-click `Lemur-1.2.0.msi`. It installs just for you, into `%LOCALAPPDATA%\Programs\Lemur`, so it doesn't need an administrator.
+1.  Double-click `Lemur-1.2.1.msi`. It installs just for you, into `%LOCALAPPDATA%\Programs\Lemur`, so it doesn't need an administrator.
 2.  The installer isn't signed yet, so Windows may show **Windows protected your PC**. Choose **More info**, then **Run anyway**.
 3.  When it finishes, let it start Lemur. The [setup window](Manual#first-run-setup) opens the first time.
 

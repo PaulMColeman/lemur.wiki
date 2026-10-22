@@ -74,7 +74,7 @@ Someone else may already run these for you. Then all you need is their address a
 
 ## Install in three steps
 
-1.  **Run `Lemur-1.2.0.msi`.** It installs into your own profile, so it doesn't ask for an administrator. Windows may warn that the publisher is unknown: choose **More info**, then **Run anyway**.
+1.  **Run `Lemur-1.2.1.msi`.** It installs into your own profile, so it doesn't ask for an administrator. Windows may warn that the publisher is unknown: choose **More info**, then **Run anyway**.
 2.  **Let it start Lemur** when it finishes. A setup window asks for your server's address and your key, and tests the connection.
 3.  **Join a call.** The tray icon turns red while it records. Notes appear in `Documents\Meeting Notes` a few minutes after the call.
 
